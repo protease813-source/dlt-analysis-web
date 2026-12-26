@@ -1,8 +1,8 @@
 'use strict';
-const CACHE = 'dlt-pages-v2-20261226-1';
-const APP = ['./', './index.html', './scripts/dlt-engine.js', './scripts/dlt-ui.js', './styles.css', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE = 'dlt-pages-v3-20261226-1';
+const APP = ['./', './index.html', './scripts/dlt-engine.js', './scripts/dlt-ui.js', './scripts/combo-v3.js', './scripts/combo-v3-ui.js', './styles.css', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP)).then(() => self.skipWaiting())));
-self.addEventListener('activate', event => event.waitUntil(caches.keys().then(names => Promise.all(names.filter(n => n.startsWith('dlt-pages-v2-') && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
+self.addEventListener('activate', event => event.waitUntil(caches.keys().then(names => Promise.all(names.filter(n => (n.startsWith('dlt-pages-v2-')||n.startsWith('dlt-pages-v3-')) && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', event => {
   if(event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(fetch(event.request).then(response => {
