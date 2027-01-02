@@ -6980,14 +6980,29 @@
         8,
         9
       ]
+    },
+    {
+      "issue": "27001",
+      "date": "2027-01-02",
+      "front": [
+        5,
+        15,
+        16,
+        33,
+        34
+      ],
+      "back": [
+        8,
+        10
+      ]
     }
   ],
   "origin": "github-actions",
   "verification": {
-    "issue": "26150",
+    "issue": "27001",
     "status": "matched",
     "sourceUrl": "https://www.shsportslottery.com/dlt/kjgg.html",
-    "checkedAt": "2026-12-30T16:36:06.584Z"
+    "checkedAt": "2027-01-02T16:00:26.731Z"
   },
-  "lastSynced": "2026-12-30T16:36:10.600Z"
+  "lastSynced": "2027-01-02T16:00:30.628Z"
 }
